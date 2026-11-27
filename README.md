@@ -1,7 +1,7 @@
 # Quinonoid simulations
 
 Input files and scripts to reproduce the molecular dynamics simulations
-reported in the supporting information of *[manuscript title]*.
+reported in the supporting information of *"Discovery of cryptic C-C bond forming activity within the pyridoxal-5’-phosphate (PLP) transaminase biocatalyst family"*.
 
 The simulations model the PLP-derived **quinonoid intermediate** bound in the
 active site of two transaminases:
